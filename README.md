@@ -6,7 +6,7 @@
 [![Hardware Loop](https://img.shields.io/badge/Loop%20Rate-200%20Hz%20(5%20ms)-orange.svg)]()
 
 An embedded control systems implementation of **Linear Active Disturbance Rejection Control (LADRC)** on an **ESP32** microcontroller to achieve real-time vibration suppression and rapid oscillation damping in an underdamped flexible cantilever beam driven by a 12V DC motor.
-
+    
 ---
 
 ## Video Demonstration
